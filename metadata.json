@@ -1,0 +1,6 @@
+{
+  "name": "Quantum Vision Intelligence",
+  "description": "Premium real-time object detection, multi-object tracking, smart path prediction, loitering alerts, geofencing, heatmaps, and server-side AI report generation and vocal commands with neural cyber-intelligence styling.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
